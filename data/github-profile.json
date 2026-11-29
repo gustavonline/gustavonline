@@ -1,8 +1,8 @@
 {
   "schemaVersion": 3,
-  "generatedAt": "2026-11-28T20:22:42.184Z",
+  "generatedAt": "2026-11-29T07:44:09.996Z",
   "sourceReadme": "https://github.com/gustavonline/gustavonline/blob/main/README.md",
-  "sourceRevision": "aaaaebd8bc56cd4a873fe7738c4ffbec1c5e15c2",
+  "sourceRevision": "4a0a0c0d36cfe716a32bf6fee72bf5c2102f14c1",
   "readmeSha256": "63873f4f6f521512851fd4fa0aea2a9e063e880ac283caef21ac566bf6588c82",
   "windowDays": 30,
   "projects": [
@@ -12,7 +12,7 @@
       "name": "Agentic System",
       "url": "https://github.com/arcitai/agentic-system",
       "description": "Prepare useful working ground for AI: a clear outcome, reliable context, suitable tools and a way to judge the result.",
-      "commits": 38,
+      "commits": 35,
       "isPublic": true,
       "category": "tools",
       "status": "Open source",
@@ -26,7 +26,7 @@
       "name": "The Onlinesourdough Method",
       "url": "https://github.com/onlinesourdough/OSM-plugin",
       "description": "I built The Onlinesourdough Method to give AI assistants a useful foundation: relevant data, business context and reusable ways of working, kept in sources I control.",
-      "commits": 315,
+      "commits": 313,
       "isPublic": true,
       "category": "tools",
       "status": "Open source",
@@ -158,20 +158,10 @@
     }
   ],
   "contributions": {
-    "from": "2025-11-29",
-    "to": "2026-11-28",
-    "total": 44918,
+    "from": "2025-11-30",
+    "to": "2026-11-29",
+    "total": 44917,
     "weeks": [
-      {
-        "days": [
-          {
-            "date": "2025-11-29",
-            "weekday": 6,
-            "count": 1,
-            "level": 1
-          }
-        ]
-      },
       {
         "days": [
           {
@@ -2561,6 +2551,16 @@
             "weekday": 6,
             "count": 3,
             "level": 1
+          }
+        ]
+      },
+      {
+        "days": [
+          {
+            "date": "2026-11-29",
+            "weekday": 0,
+            "count": 0,
+            "level": 0
           }
         ]
       }
