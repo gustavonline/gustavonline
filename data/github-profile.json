@@ -1,8 +1,8 @@
 {
   "schemaVersion": 3,
-  "generatedAt": "2026-12-01T02:44:32.272Z",
+  "generatedAt": "2026-12-02T03:10:13.504Z",
   "sourceReadme": "https://github.com/gustavonline/gustavonline/blob/main/README.md",
-  "sourceRevision": "029fe6264521372b4d8d6fb4b10572e052b3b5ed",
+  "sourceRevision": "aaec16e5b5648fc0effe4e5ed627e779e3e8ba63",
   "readmeSha256": "63873f4f6f521512851fd4fa0aea2a9e063e880ac283caef21ac566bf6588c82",
   "windowDays": 30,
   "projects": [
@@ -26,16 +26,16 @@
       "name": "The Onlinesourdough Method",
       "url": "https://github.com/onlinesourdough/OSM-plugin",
       "description": "I built The Onlinesourdough Method to give AI assistants a useful foundation: relevant data, business context and reusable ways of working, kept in sources I control.",
-      "commits": 314,
+      "commits": 316,
       "isPublic": true,
       "category": "tools",
       "status": "Open source",
       "icon": "/assets/project-marks/aios.svg",
       "readme": {
         "section": "Why I built this",
-        "url": "https://github.com/onlinesourdough/OSM-plugin/blob/5892a35666239cdcd2c840ce5e1cccd6424fc9c4/README.md#why-i-built-this",
-        "revision": "5892a35666239cdcd2c840ce5e1cccd6424fc9c4",
-        "sha256": "6d9c9df589378737ae984099db3444edd4dbc48f0f39fe2043a7c208ecca5313",
+        "url": "https://github.com/onlinesourdough/OSM-plugin/blob/932b663dbc6636f214436b90fb4e887a699f9e0d/README.md#why-i-built-this",
+        "revision": "932b663dbc6636f214436b90fb4e887a699f9e0d",
+        "sha256": "fc4685f717c6fde9b10caebf96dd404031ec7d0c9433c7b75c90dc02f0439387",
         "paragraphs": [
           "I built The Onlinesourdough Method to give AI assistants a useful foundation: relevant data, business context and reusable ways of working, kept in sources I control.",
           "The method installs as a native plugin in Codex and Claude Code and adds reusable skills for context, onboarding, writing and collaboration. It builds on open formats such as Agent Skills and on what those apps already provide, so I mostly write methods and small adaptations, with little code to maintain.",
@@ -148,7 +148,7 @@
       "name": "Portfolio",
       "url": "https://github.com/gustavonline/gustavonline-website",
       "description": "Portfolio — my personal website, current projects, open source work and real GitHub activity.",
-      "commits": 37,
+      "commits": 28,
       "isPublic": true,
       "category": "resources",
       "status": "Open source",
@@ -158,18 +158,12 @@
     }
   ],
   "contributions": {
-    "from": "2025-12-02",
-    "to": "2026-12-01",
-    "total": 44935,
+    "from": "2025-12-03",
+    "to": "2026-12-02",
+    "total": 44940,
     "weeks": [
       {
         "days": [
-          {
-            "date": "2025-12-02",
-            "weekday": 2,
-            "count": 1,
-            "level": 1
-          },
           {
             "date": "2025-12-03",
             "weekday": 3,
@@ -2559,6 +2553,12 @@
           {
             "date": "2026-12-01",
             "weekday": 2,
+            "count": 6,
+            "level": 1
+          },
+          {
+            "date": "2026-12-02",
+            "weekday": 3,
             "count": 0,
             "level": 0
           }
