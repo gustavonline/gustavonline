@@ -1,8 +1,8 @@
 {
   "schemaVersion": 3,
-  "generatedAt": "2026-12-10T03:23:31.446Z",
+  "generatedAt": "2026-12-10T23:12:07.981Z",
   "sourceReadme": "https://github.com/gustavonline/gustavonline/blob/main/README.md",
-  "sourceRevision": "e442b711c54c3649dbfd0b6d64b01e16ec56bf56",
+  "sourceRevision": "9579c08e6b5c5b1174a4f760db50a5fcacade4f3",
   "readmeSha256": "63873f4f6f521512851fd4fa0aea2a9e063e880ac283caef21ac566bf6588c82",
   "windowDays": 30,
   "projects": [
@@ -26,7 +26,7 @@
       "name": "The Onlinesourdough Method",
       "url": "https://github.com/onlinesourdough/OSM-plugin",
       "description": "I built The Onlinesourdough Method to give AI assistants a useful foundation: relevant data, business context and reusable ways of working, kept in sources I control.",
-      "commits": 268,
+      "commits": 260,
       "isPublic": true,
       "category": "tools",
       "status": "Open source",
