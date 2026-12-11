@@ -1,8 +1,8 @@
 {
   "schemaVersion": 3,
-  "generatedAt": "2026-12-10T23:12:07.981Z",
+  "generatedAt": "2026-12-11T15:27:20.229Z",
   "sourceReadme": "https://github.com/gustavonline/gustavonline/blob/main/README.md",
-  "sourceRevision": "9579c08e6b5c5b1174a4f760db50a5fcacade4f3",
+  "sourceRevision": "4ee07736637d2ce5ce32dfb4c7968833bced5a08",
   "readmeSha256": "63873f4f6f521512851fd4fa0aea2a9e063e880ac283caef21ac566bf6588c82",
   "windowDays": 30,
   "projects": [
@@ -26,16 +26,16 @@
       "name": "The Onlinesourdough Method",
       "url": "https://github.com/onlinesourdough/OSM-plugin",
       "description": "I built The Onlinesourdough Method to give AI assistants a useful foundation: relevant data, business context and reusable ways of working, kept in sources I control.",
-      "commits": 260,
+      "commits": 263,
       "isPublic": true,
       "category": "tools",
       "status": "Open source",
       "icon": "/assets/project-marks/aios.svg",
       "readme": {
         "section": "Why I built this",
-        "url": "https://github.com/onlinesourdough/OSM-plugin/blob/ccddd8f1c114453822cfce23c56457396162b397/README.md#why-i-built-this",
-        "revision": "ccddd8f1c114453822cfce23c56457396162b397",
-        "sha256": "56a49dc37d103329188d8418d81ee61ed2f8bc6be3c1f9265470880ecaba23f8",
+        "url": "https://github.com/onlinesourdough/OSM-plugin/blob/08c908ae9db2444975a0cd15fb72e96f123d2780/README.md#why-i-built-this",
+        "revision": "08c908ae9db2444975a0cd15fb72e96f123d2780",
+        "sha256": "6fb491a83e97efd84cfd5e050e9a0f7ccc67405804374d98f224ff24a51ba77d",
         "paragraphs": [
           "I built The Onlinesourdough Method to give AI assistants a useful foundation: relevant data, business context and reusable ways of working, kept in sources I control.",
           "The method installs as a native plugin in Codex and Claude Code and adds reusable skills for context, onboarding, writing and collaboration. It builds on open formats such as Agent Skills and on what those apps already provide, so I mostly write methods and small adaptations, with little code to maintain.",
@@ -52,7 +52,7 @@
       "name": "OpenPaperDesign",
       "url": "https://github.com/gustavonline/openpaperdesign",
       "description": "Canvas for your agent. Create layouts and graphics, map an architecture, inspect spacing and colours, leave comments, and export your work.",
-      "commits": 61,
+      "commits": 56,
       "isPublic": true,
       "category": "tools",
       "status": "Open source",
@@ -158,18 +158,12 @@
     }
   ],
   "contributions": {
-    "from": "2025-12-11",
-    "to": "2026-12-10",
-    "total": 44924,
+    "from": "2025-12-12",
+    "to": "2026-12-11",
+    "total": 44925,
     "weeks": [
       {
         "days": [
-          {
-            "date": "2025-12-11",
-            "weekday": 4,
-            "count": 4,
-            "level": 1
-          },
           {
             "date": "2025-12-12",
             "weekday": 5,
@@ -2561,6 +2555,12 @@
             "weekday": 4,
             "count": 0,
             "level": 0
+          },
+          {
+            "date": "2026-12-11",
+            "weekday": 5,
+            "count": 5,
+            "level": 1
           }
         ]
       }
