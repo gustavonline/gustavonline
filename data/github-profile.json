@@ -1,8 +1,8 @@
 {
   "schemaVersion": 3,
-  "generatedAt": "2026-12-13T04:43:25.726Z",
+  "generatedAt": "2026-12-13T21:59:03.671Z",
   "sourceReadme": "https://github.com/gustavonline/gustavonline/blob/main/README.md",
-  "sourceRevision": "a191c197e07084025508e5c6b2fbf290df5cfd45",
+  "sourceRevision": "ecea89791e97d3cc7aa2ad5366549ac932889578",
   "readmeSha256": "63873f4f6f521512851fd4fa0aea2a9e063e880ac283caef21ac566bf6588c82",
   "windowDays": 30,
   "projects": [
@@ -26,7 +26,7 @@
       "name": "The Onlinesourdough Method",
       "url": "https://github.com/onlinesourdough/OSM-plugin",
       "description": "I built The Onlinesourdough Method to give AI assistants a useful foundation: relevant data, business context and reusable ways of working, kept in sources I control.",
-      "commits": 263,
+      "commits": 259,
       "isPublic": true,
       "category": "tools",
       "status": "Open source",
@@ -52,7 +52,7 @@
       "name": "OpenPaperDesign",
       "url": "https://github.com/gustavonline/openpaperdesign",
       "description": "Canvas for your agent. Create layouts and graphics, map an architecture, inspect spacing and colours, leave comments, and export your work.",
-      "commits": 56,
+      "commits": 37,
       "isPublic": true,
       "category": "tools",
       "status": "Open source",
