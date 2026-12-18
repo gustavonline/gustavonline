@@ -1,9 +1,9 @@
 {
   "schemaVersion": 3,
-  "generatedAt": "2026-12-18T13:04:44.213Z",
+  "generatedAt": "2026-12-18T14:39:47.390Z",
   "sourceReadme": "https://github.com/gustavonline/gustavonline/blob/main/README.md",
-  "sourceRevision": "d3dd20afafaca71b6e9420849976723407568c21",
-  "readmeSha256": "63873f4f6f521512851fd4fa0aea2a9e063e880ac283caef21ac566bf6588c82",
+  "sourceRevision": "4319aeecadad2ea5460c63b9a37764ba464eaa6f",
+  "readmeSha256": "0a8510a7edeabc33de1d96d45250bf8825c6b5a7510f9856d1b8bfacb612ff8f",
   "windowDays": 30,
   "projects": [
     {
@@ -26,16 +26,16 @@
       "name": "The Onlinesourdough Method",
       "url": "https://github.com/onlinesourdough/OSM-plugin",
       "description": "I built The Onlinesourdough Method to give AI assistants a useful foundation: relevant data, business context and reusable ways of working, kept in sources I control.",
-      "commits": 259,
+      "commits": 261,
       "isPublic": true,
       "category": "tools",
       "status": "Open source",
       "icon": "/assets/project-marks/aios.svg",
       "readme": {
         "section": "Why I built this",
-        "url": "https://github.com/onlinesourdough/OSM-plugin/blob/08c908ae9db2444975a0cd15fb72e96f123d2780/README.md#why-i-built-this",
-        "revision": "08c908ae9db2444975a0cd15fb72e96f123d2780",
-        "sha256": "6fb491a83e97efd84cfd5e050e9a0f7ccc67405804374d98f224ff24a51ba77d",
+        "url": "https://github.com/onlinesourdough/OSM-plugin/blob/016bc4e12a148d4eb51f2eac41604130c9620efb/README.md#why-i-built-this",
+        "revision": "016bc4e12a148d4eb51f2eac41604130c9620efb",
+        "sha256": "0fce8648154c6dbd099c7ccd8bc598a2eb7a8180e1998919177068bf7c8f7e66",
         "paragraphs": [
           "I built The Onlinesourdough Method to give AI assistants a useful foundation: relevant data, business context and reusable ways of working, kept in sources I control.",
           "The method installs as a native plugin in Codex and Claude Code and adds reusable skills for context, onboarding, writing and collaboration. It builds on open formats such as Agent Skills and on what those apps already provide, so I mostly write methods and small adaptations, with little code to maintain.",
@@ -160,7 +160,7 @@
   "contributions": {
     "from": "2025-12-19",
     "to": "2026-12-18",
-    "total": 44928,
+    "total": 44933,
     "weeks": [
       {
         "days": [
@@ -2559,8 +2559,8 @@
           {
             "date": "2026-12-18",
             "weekday": 5,
-            "count": 0,
-            "level": 0
+            "count": 5,
+            "level": 1
           }
         ]
       }
