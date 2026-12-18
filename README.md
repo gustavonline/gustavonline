@@ -1,16 +1,14 @@
 # Gustav Anderson
 
-Founder working with data, AI and software. I help you organize your data and context for valuable work with AI. See what I’m building and take what’s useful.
+I build businesses on data and context at [onlinesourdough](https://onlinesourdough.com) and share open setups at [Starters](https://starters.onlinesourdough.com). For 1:1 work, check out [The Fermentary](https://onlinesourdough.com/fermentary/).
 
-[gustavonline](https://gustavonline.com) · [YouTube](https://www.youtube.com/@gustavonline) · [LinkedIn](https://www.linkedin.com/in/gustavandersonn/)
-
-Build tools and workflows you can keep improving with [onlinesourdough](https://onlinesourdough.com). Put AI to work across your teams with [Arc’IT AI](https://arcitai.com).
+[gustavonline](https://gustavonline.com) · [YouTube](https://www.youtube.com/@gustavonline) · [X](https://x.com/gustavonline) · [LinkedIn](https://www.linkedin.com/in/gustavandersonn/)
 
 ## Working on right now
 
 <!-- active-projects:start -->
+- [The Onlinesourdough Method](https://github.com/onlinesourdough/OSM-plugin): Data and context routines for AI agents around a Business Operating Model you own, plus a hosted MCP server at `mcp.onlinesourdough.com`.
 - [Agentic System](https://github.com/arcitai/agentic-system): Prepare useful working ground for AI: a clear outcome, reliable context, suitable tools and a way to judge the result.
-- [The Onlinesourdough Method](https://github.com/onlinesourdough/OSM-plugin): I built The Onlinesourdough Method to give AI assistants a useful foundation: relevant data, business context and reusable ways of working, kept in sources I control.
 - [OpenPaperDesign](https://github.com/gustavonline/openpaperdesign): Canvas for your agent. Create layouts and graphics, map an architecture, inspect spacing and colours, leave comments, and export your work.
 <!-- active-projects:end -->
 
@@ -28,8 +26,17 @@ Build tools and workflows you can keep improving with [onlinesourdough](https://
 
 - [Pi Desktop](https://github.com/gustavonline/pi-desktop): A desktop app I built for the Pi coding agent. I’ve paused development; community maintainers are welcome.
 
-**Resources**
+**More**
 
 - [YouTube content](https://github.com/gustavonline/youtube-content): Notes, examples, and useful files to go with my YouTube videos.
-- [Portfolio](https://github.com/gustavonline/gustavonline-website): Portfolio — my personal website, current projects, open source work and real GitHub activity.
+- [gustavonline.com](https://github.com/gustavonline/gustavonline-website): My personal website, Monday letters, open-source work and live GitHub activity.
 <!-- useful-projects:end -->
+
+
+
+
+
+
+
+
+
