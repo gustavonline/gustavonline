@@ -1,8 +1,8 @@
 {
   "schemaVersion": 3,
-  "generatedAt": "2026-12-22T00:51:37.192Z",
+  "generatedAt": "2026-12-22T14:25:07.198Z",
   "sourceReadme": "https://github.com/gustavonline/gustavonline/blob/main/README.md",
-  "sourceRevision": "58bcbe904402d767323828ce434bb3a18388ee48",
+  "sourceRevision": "6e37163429d2f9bed21cd1a28d5562a1b77dea30",
   "readmeSha256": "0a8510a7edeabc33de1d96d45250bf8825c6b5a7510f9856d1b8bfacb612ff8f",
   "windowDays": 30,
   "projects": [
@@ -26,7 +26,7 @@
       "name": "The Onlinesourdough Method",
       "url": "https://github.com/onlinesourdough/OSM-plugin",
       "description": "I built The Onlinesourdough Method to give AI assistants a useful foundation: relevant data, business context and reusable ways of working, kept in sources I control.",
-      "commits": 144,
+      "commits": 127,
       "isPublic": true,
       "category": "tools",
       "status": "Open source",
@@ -127,7 +127,7 @@
       "status": "Community handoff",
       "icon": "/assets/project-marks/pi-desktop.svg",
       "pinned": true,
-      "stars": 154
+      "stars": 155
     },
     {
       "owner": "gustavonline",
@@ -135,7 +135,7 @@
       "name": "YouTube content",
       "url": "https://github.com/gustavonline/youtube-content",
       "description": "Notes, examples, and useful files to go with my YouTube videos.",
-      "commits": 4,
+      "commits": 0,
       "isPublic": true,
       "category": "resources",
       "status": "Resources",
