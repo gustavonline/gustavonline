@@ -1,8 +1,8 @@
 {
   "schemaVersion": 3,
-  "generatedAt": "2026-12-23T06:19:21.656Z",
+  "generatedAt": "2026-12-23T14:07:31.574Z",
   "sourceReadme": "https://github.com/gustavonline/gustavonline/blob/main/README.md",
-  "sourceRevision": "5b58d09aa99fec8e66bd711e7ca3755da44ba9b7",
+  "sourceRevision": "0357a88d5734759dceb4647844027e7d9878abd4",
   "readmeSha256": "0a8510a7edeabc33de1d96d45250bf8825c6b5a7510f9856d1b8bfacb612ff8f",
   "windowDays": 30,
   "projects": [
@@ -26,7 +26,7 @@
       "name": "The Onlinesourdough Method",
       "url": "https://github.com/onlinesourdough/OSM-plugin",
       "description": "I built The Onlinesourdough Method to give AI assistants a useful foundation: relevant data, business context and reusable ways of working, kept in sources I control.",
-      "commits": 115,
+      "commits": 98,
       "isPublic": true,
       "category": "tools",
       "status": "Open source",
@@ -148,7 +148,7 @@
       "name": "Portfolio",
       "url": "https://github.com/gustavonline/gustavonline-website",
       "description": "Portfolio — my personal website, current projects, open source work and real GitHub activity.",
-      "commits": 4,
+      "commits": 3,
       "isPublic": true,
       "category": "resources",
       "status": "Open source",
