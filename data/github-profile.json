@@ -1,8 +1,8 @@
 {
   "schemaVersion": 3,
-  "generatedAt": "2026-12-24T18:59:49.512Z",
+  "generatedAt": "2026-12-25T06:34:20.714Z",
   "sourceReadme": "https://github.com/gustavonline/gustavonline/blob/main/README.md",
-  "sourceRevision": "3e815bbea77e197ed23956ccb57cccf4b5c0d499",
+  "sourceRevision": "8c98973a687afe2c1164b6b97d5dfb2dc7c173d7",
   "readmeSha256": "0a8510a7edeabc33de1d96d45250bf8825c6b5a7510f9856d1b8bfacb612ff8f",
   "windowDays": 30,
   "projects": [
@@ -26,7 +26,7 @@
       "name": "The Onlinesourdough Method",
       "url": "https://github.com/onlinesourdough/OSM-plugin",
       "description": "I built The Onlinesourdough Method to give AI assistants a useful foundation: relevant data, business context and reusable ways of working, kept in sources I control.",
-      "commits": 70,
+      "commits": 56,
       "isPublic": true,
       "category": "tools",
       "status": "Open source",
@@ -158,18 +158,12 @@
     }
   ],
   "contributions": {
-    "from": "2025-12-25",
-    "to": "2026-12-24",
+    "from": "2025-12-26",
+    "to": "2026-12-25",
     "total": 44911,
     "weeks": [
       {
         "days": [
-          {
-            "date": "2025-12-25",
-            "weekday": 4,
-            "count": 0,
-            "level": 0
-          },
           {
             "date": "2025-12-26",
             "weekday": 5,
@@ -2559,6 +2553,12 @@
           {
             "date": "2026-12-24",
             "weekday": 4,
+            "count": 0,
+            "level": 0
+          },
+          {
+            "date": "2026-12-25",
+            "weekday": 5,
             "count": 0,
             "level": 0
           }
